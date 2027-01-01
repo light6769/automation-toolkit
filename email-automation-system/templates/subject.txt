@@ -1,0 +1,1 @@
+Hi {{ name }}, your {{ event }} seat is booked

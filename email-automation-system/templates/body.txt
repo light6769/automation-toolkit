@@ -1,0 +1,6 @@
+Hi {{ name }},
+
+Your seat for {{ event }} on {{ date }} is booked.
+Venue: {{ venue }}
+
+Reply to this mail if you need to change anything.
